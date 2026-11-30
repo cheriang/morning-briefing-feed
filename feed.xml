@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Nov 2026 11:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:01:42 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Monday, November 30</title>
+      <description>In world business, India's economy grew seven point nine percent in the second quarter, beating estimates and giving the Reserve Bank of India more room to tighten monetary policy as inflation…</description>
+      <guid isPermaLink="false">2026-11-30</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-11-30.mp3" length="2897709" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>06:02</itunes:duration>
+      <itunes:episode>215</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Wednesday, November 25</title>
       <description>The US is preparing to unveil a new round of tariffs targeting major trading partners including China and the European Union. The announcement is expected imminently, and markets are watching…</description>
@@ -118,33 +127,6 @@
       <pubDate>Mon, 02 Nov 2026 06:00:00 -0500</pubDate>
       <itunes:duration>05:19</itunes:duration>
       <itunes:episode>187</itunes:episode>
-    </item>
-    <item>
-      <title>Briefing — Friday, October 30</title>
-      <description>In world business, big tech earnings are rattling markets this morning. Amazon is down seven percent and Intel is plunging twenty-five percent in premarket trading as investors question whether the…</description>
-      <guid isPermaLink="false">2026-10-30</guid>
-      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-10-30.mp3" length="3758637" type="audio/mpeg"/>
-      <pubDate>Fri, 30 Oct 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>07:50</itunes:duration>
-      <itunes:episode>184</itunes:episode>
-    </item>
-    <item>
-      <title>Briefing — Thursday, October 29</title>
-      <description>In world business, two central bank stories worth tracking. European Central Bank President Christine Lagarde has announced she will stand down in February, opening a leadership transition at one of…</description>
-      <guid isPermaLink="false">2026-10-29</guid>
-      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-10-29.mp3" length="3538989" type="audio/mpeg"/>
-      <pubDate>Thu, 29 Oct 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>07:22</itunes:duration>
-      <itunes:episode>183</itunes:episode>
-    </item>
-    <item>
-      <title>Briefing — Wednesday, October 28</title>
-      <description>In world business, Treasury yields edged higher overnight as markets wait on the Federal Reserve's next rate decision. That's the dominant macro signal heading into the day. Alongside that…</description>
-      <guid isPermaLink="false">2026-10-28</guid>
-      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-10-28.mp3" length="3247917" type="audio/mpeg"/>
-      <pubDate>Wed, 28 Oct 2026 06:00:00 -0400</pubDate>
-      <itunes:duration>06:46</itunes:duration>
-      <itunes:episode>182</itunes:episode>
     </item>
   </channel>
 </rss>
