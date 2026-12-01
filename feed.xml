@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:01:47 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Tuesday, December 1</title>
+      <description>In world business, eurozone inflation eased slightly from a three-year high, but the European Central Bank is still expected to raise rates — the energy price shock tied to the Iran conflict and the…</description>
+      <guid isPermaLink="false">2026-12-01</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-01.mp3" length="3127149" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>06:31</itunes:duration>
+      <itunes:episode>216</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Monday, November 30</title>
       <description>In world business, India's economy grew seven point nine percent in the second quarter, beating estimates and giving the Reserve Bank of India more room to tighten monetary policy as inflation…</description>
