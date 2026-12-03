@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:01:41 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Thursday, December 3</title>
+      <description>In world business, Salesforce is taking a hit this morning — shares down ten percent after the company issued a weaker-than-expected revenue forecast for the current quarter, even though it beat on…</description>
+      <guid isPermaLink="false">2026-12-03</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-03.mp3" length="3133869" type="audio/mpeg"/>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>06:32</itunes:duration>
+      <itunes:episode>218</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Wednesday, December 2</title>
       <description>In world business, Australia's economy grew at just one point nine percent in the third quarter — a more than one-year low and below estimates. The miss complicates the Reserve Bank of Australia's…</description>
@@ -136,15 +145,6 @@
       <pubDate>Thu, 12 Nov 2026 06:00:00 -0500</pubDate>
       <itunes:duration>07:37</itunes:duration>
       <itunes:episode>197</itunes:episode>
-    </item>
-    <item>
-      <title>Briefing — Monday, November 2</title>
-      <description>With midterm elections tomorrow, markets are already pricing in potential shifts. A Democratic gain in Congress could tighten oversight on defense contractors, healthcare companies, crypto…</description>
-      <guid isPermaLink="false">2026-11-02</guid>
-      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-11-02.mp3" length="2549229" type="audio/mpeg"/>
-      <pubDate>Mon, 02 Nov 2026 06:00:00 -0500</pubDate>
-      <itunes:duration>05:19</itunes:duration>
-      <itunes:episode>187</itunes:episode>
     </item>
   </channel>
 </rss>
