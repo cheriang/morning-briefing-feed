@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:01:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:01:52 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Friday, December 4</title>
+      <description>In world business, the OECD has upgraded its growth outlook for the UK but flagged that higher energy costs and weather volatility could undermine that momentum heading into next year. Separately…</description>
+      <guid isPermaLink="false">2026-12-04</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-04.mp3" length="3478125" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>07:15</itunes:duration>
+      <itunes:episode>219</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Thursday, December 3</title>
       <description>In world business, Salesforce is taking a hit this morning — shares down ten percent after the company issued a weaker-than-expected revenue forecast for the current quarter, even though it beat on…</description>
