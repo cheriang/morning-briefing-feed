@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:01:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:01:57 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Wednesday, December 9</title>
+      <description>In world business, Stellantis shares have hit their lowest point since the company's twenty twenty-one merger, and Moody's has moved its outlook on Stellantis bonds to negative — warning that…</description>
+      <guid isPermaLink="false">2026-12-09</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-09.mp3" length="3414381" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>07:07</itunes:duration>
+      <itunes:episode>224</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Tuesday, December 8</title>
       <description>In world business, the new Federal Reserve chairman Kevin Warsh is pushing for more open internal debate and greater transparency in how the Fed communicates — a shift from the institution's…</description>
