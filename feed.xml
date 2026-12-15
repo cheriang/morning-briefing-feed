@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:01:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:01:55 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Tuesday, December 15</title>
+      <description>In world business, UK wage data out this morning shows regular earnings growth slowed to three point four percent in the three months through October — and once inflation is factored in, real wage…</description>
+      <guid isPermaLink="false">2026-12-15</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-15.mp3" length="3387693" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>07:03</itunes:duration>
+      <itunes:episode>230</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Monday, December 14</title>
       <description>In world business, an analyst is making the case that Nvidia should proactively cut its revenue growth forecast for next year — from seventy-five percent down to somewhere between fifty-five and…</description>
