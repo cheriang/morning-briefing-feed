@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:01:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:01:39 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Wednesday, December 16</title>
+      <description>Wall Street is closing out 2026 on a rough note. Both the Dow and the Nasdaq have erased their gains for the year, with inflation, interest rate uncertainty, and AI valuation concerns all weighing…</description>
+      <guid isPermaLink="false">2026-12-16</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-16.mp3" length="2948205" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>06:08</itunes:duration>
+      <itunes:episode>231</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Tuesday, December 15</title>
       <description>In world business, UK wage data out this morning shows regular earnings growth slowed to three point four percent in the three months through October — and once inflation is factored in, real wage…</description>
