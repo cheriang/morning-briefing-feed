@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:01:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:02:08 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Friday, December 25</title>
+      <description>On the gaming side, the NFL Christmas slate is drawing significant attention across prediction markets and sportsbooks. DraftKings has the Philadelphia Eagles as seven-point underdogs tonight…</description>
+      <guid isPermaLink="false">2026-12-25</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-25.mp3" length="3440685" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>07:10</itunes:duration>
+      <itunes:episode>240</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Thursday, December 24</title>
       <description>In world business, the Federal Reserve's preferred inflation gauge came in hotter than expected, pushing the ten-year Treasury yield to five point zero two percent — a level that signals persistent…</description>
@@ -199,15 +208,6 @@
       <pubDate>Wed, 25 Nov 2026 06:00:00 -0500</pubDate>
       <itunes:duration>07:36</itunes:duration>
       <itunes:episode>210</itunes:episode>
-    </item>
-    <item>
-      <title>Briefing — Tuesday, November 24</title>
-      <description>In world business, the Bank of France governor told CNBC he still expects growth despite recession risk signals, pointing to resilience in defense, aerospace, and electricity. That's a useful read…</description>
-      <guid isPermaLink="false">2026-11-24</guid>
-      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-11-24.mp3" length="3678189" type="audio/mpeg"/>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 -0500</pubDate>
-      <itunes:duration>07:40</itunes:duration>
-      <itunes:episode>209</itunes:episode>
     </item>
   </channel>
 </rss>
