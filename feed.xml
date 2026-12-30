@@ -13,13 +13,22 @@
       <link>https://cheriang.github.io/morning-briefing-feed/feed.xml</link>
     </image>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:02:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:02:09 +0000</lastBuildDate>
     <itunes:author>George Cherian</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://cheriang.github.io/morning-briefing-feed/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Personalized daily briefing covering business, markets, and industry news. Single-listener feed.</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Briefing — Wednesday, December 30</title>
+      <description>Treasury yields are moving higher this morning as investors wait on the minutes from the Federal Reserve's December meeting. The key question traders are pricing in is whether a January rate hike is…</description>
+      <guid isPermaLink="false">2026-12-30</guid>
+      <enclosure url="https://cheriang.github.io/morning-briefing-feed/episodes/briefing_2026-12-30.mp3" length="3453933" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 -0500</pubDate>
+      <itunes:duration>07:12</itunes:duration>
+      <itunes:episode>245</itunes:episode>
+    </item>
     <item>
       <title>Briefing — Tuesday, December 29</title>
       <description>In world business, Treasury yields are ticking up this morning as investors wait on the release of Federal Reserve meeting minutes later this week. Separately, a potential fifty percent tariff on…</description>
